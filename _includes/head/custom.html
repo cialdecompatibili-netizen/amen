@@ -21,16 +21,16 @@ REGOLE: dentro le doppie graffe di output di Liquid non scrivere MAI una graffa 
 <link rel="stylesheet" href="{{ '/assets/css/menu.css' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/css/post-cover.css' | relative_url }}" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="{{ '/assets/css/post-cover.css' | relative_url }}"></noscript><link rel="stylesheet" href="{{ '/assets/css/gaming.css' | relative_url }}">
 <style>
 :root {
-  --t-accent:      {{ t.accent      | default: '#1f4e79' }};
+  --t-accent:      {{ t.accent      | default: '#2f78bd' }};
   --t-accent-dark: {{ t.accent_dark | default: '#0b3b46' }};
-  --gc-acc:      {{ t.accent      | default: '#1f4e79' }};
+  --gc-acc:      {{ t.accent      | default: '#2f78bd' }};
   --gc-ink:      {{ t.accent_dark | default: '#0e1116' }};
   --t-nav-bg:      {{ t.nav_bg      | default: '#ffffff' }};
   --t-nav-text:    {{ t.nav_text    | default: '#111111' }};
   --t-nav-hover:   {{ t.nav_hover   | default: '#555555' }};
   --t-body-bg:     {{ t.body_bg     | default: '#ffffff' }};
   --t-text:        {{ t.text        | default: '#3a3a3a' }};
-  --t-link:        {{ t.link        | default: '#1f4e79' }};
+  --t-link:        {{ t.link        | default: '#2f78bd' }};
   --t-font:        {{ t.font        | default: "'Inter', -apple-system, sans-serif" }};
   --t-radius:      {{ t.radius      | default: '10px' }};
   --t-font-scale:  {{ t.font_scale  | default: '1' }};
@@ -104,7 +104,7 @@ body { font-size: calc(1rem * var(--t-font-scale)); }
   text-decoration: none;
   white-space: nowrap;
 }
-.dropdown-menu a:hover { background: #edf1f4; color: #1f4e79 !important; }
+.dropdown-menu a:hover { background: #edf1f4; color: #2f78bd !important; }
 /* Sfondo sottomenu: bianco (hover tinta chiara chiarissimo), niente colore scuro del tema */
 .greedy-nav .dropdown-menu,
 .greedy-nav .hidden-links,
@@ -113,7 +113,7 @@ body { font-size: calc(1rem * var(--t-font-scale)); }
 .greedy-nav .hidden-links a,
 .greedy-nav .hidden-links li { background: #fff !important; color: #333 !important; }
 .greedy-nav .dropdown-menu a:hover,
-.greedy-nav .hidden-links a:hover { background: #edf1f4 !important; color: #1f4e79 !important; }
+.greedy-nav .hidden-links a:hover { background: #edf1f4 !important; color: #2f78bd !important; }
 .dropdown-menu .dropdown-sep {
   border-top: 1px solid #eee;
   margin: 4px 0;
@@ -219,7 +219,7 @@ body { font-size: calc(1rem * var(--t-font-scale)); }
 .article-auto-toc__title{position:absolute;top:0;left:1.2rem;transform:translateY(-50%);margin:0;padding:.1rem .8rem;border:1px solid rgba(0,0,0,.12);border-radius:999px;background:#fff;font-size:.85rem;font-weight:700;letter-spacing:.04em;line-height:1.4}
 .article-auto-toc ol{list-style:none;margin:0;padding:0}
 .article-auto-toc li{margin:0;font-size:inherit}
-.article-auto-toc a{display:block;padding:.2rem 0;line-height:1.35;font-weight:600;color:var(--t-link,#1f4e79);text-decoration:none}
+.article-auto-toc a{display:block;padding:.2rem 0;line-height:1.35;font-weight:600;color:var(--t-link,#2f78bd);text-decoration:none}
 .article-auto-toc a:hover{text-decoration:underline}
 .article-auto-toc ol ol{margin:.05rem 0 .3rem .9rem;padding-left:.7rem}
 .article-auto-toc ol ol a{font-weight:400}
@@ -557,7 +557,7 @@ document.addEventListener('DOMContentLoaded', function(){
 {%- comment -%} X di chiusura ricerca (overlay .search-content): bottone dentro l'overlay, fisso in alto a destra; clic = stesso toggle del menu. Esc gia' gestito dal tema. {%- endcomment -%}
 <style>
   .sb-xchiudi{position:fixed;top:1rem;right:1.2rem;z-index:99999;width:2.6rem;height:2.6rem;border:1px solid #d8d2c8;border-radius:50%;background:#fff;color:#333;font-size:1.6rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.15)}
-  .sb-xchiudi:hover{border-color:var(--t-accent,#1f4e79);color:var(--t-accent,#1f4e79)}
+  .sb-xchiudi:hover{border-color:var(--t-accent,#2f78bd);color:var(--t-accent,#2f78bd)}
 </style>
 <script>
 document.addEventListener('DOMContentLoaded',function(){

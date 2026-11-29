@@ -1,10 +1,10 @@
 {
-  "accent": "#1f4e79",
-  "accent_dark": "#0e2336",
-  "nav_bg": "#ffffff",
-  "nav_text": "#0e1116",
-  "nav_hover": "#1f4e79",
-  "body_bg": "#ffffff",
-  "text": "#26333b",
-  "link": "#1f4e79"
+    "accent":  "#2f78bd",
+    "accent_dark":  "#1b4a7a",
+    "nav_bg":  "#fdfefe",
+    "nav_text":  "#0e1116",
+    "nav_hover":  "#2f78bd",
+    "body_bg":  "#fbfdff",
+    "text":  "#2a3a4a",
+    "link":  "#2f78bd"
 }
