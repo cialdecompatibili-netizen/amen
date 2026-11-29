@@ -3,31 +3,31 @@
     "id": "hero",
     "nome": "Hero",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Faith · Bible · Prayer</p><h1 class=\"gc-h1\">God's Word, <em>explained simply.</em></h1><p class=\"gc-lead\">Guides to reading the Bible, learning to pray and growing in faith, day by day. Free, in Italian and English.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/en/bible-studies/\">Start here</a><a class=\"gc-btn gc-btn-o\" href=\"__BASEURL__/en/blog/\">Read the guides</a></div></div><div class=\"ent-cycle\"><div><b>Read</b><span>One passage at a time, calmly</span></div><div><b>Understand</b><span>Who wrote it, to whom and in what context</span></div><div><b>Pray</b><span>Answer God in your own words</span></div><div><b>Live</b><span>One practical step for today</span></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Faith · Bible · Prayer</p><h1 class=\"gc-h1\">The Gospel, prayer, <em>and the Christian life.</em></h1><p class=\"gc-lead\">A clear place to read the Word, pray every day and live the liturgical year. Free, in English and Italian.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"#parola\">Word of the day</a><a class=\"gc-btn gc-btn-o\" href=\"__BASEURL__/en/blog/\">Read the articles</a></div></div><div class=\"ent-cycle\"><div><b>Word</b><span>The Gospel of each day</span></div><div><b>Prayer</b><span>Simple words to pray</span></div><div><b>Liturgical year</b><span>Advent, Christmas, Lent, Easter</span></div><div><b>Christian life</b><span>One concrete step for today</span></div></div></div></section></div>"
   },
   {
-    "id": "contesto",
-    "nome": "In breve",
+    "id": "advent",
+    "nome": "Advent",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"contesto\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">At a glance</p><h2 class=\"gc-h2\">Why Amen</h2><p class=\"gc-lead\">A clear starting point for anyone approaching the Bible, without jargon and without hurry.</p><div class=\"ent-stats\"><div><b>Free</b><span>Guides and articles at no cost</span></div><div><b>2 languages</b><span>Italian and English</span></div><div><b>Simple</b><span>For beginners and for those going deeper</span></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"avvento\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Liturgical season</p><h2 class=\"gc-h2\">Advent: waiting for Christmas</h2><p class=\"gc-lead\">The liturgical year begins today, Sunday 29 November 2026, and leads to Christmas on 25 December. Four weeks to prepare.</p><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><span class=\"n\">01</span><b>Week one</b><ul><li>Keep watch</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">02</span><b>Week two</b><ul><li>Prepare the way</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">03</span><b>Week three</b><ul><li>The joy of waiting</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">04</span><b>Week four</b><ul><li>At the door of Christmas</li></ul></div></div></div></section></div>"
   },
   {
-    "id": "servizi",
-    "nome": "Cosa trovi",
+    "id": "parola",
+    "nome": "Word of the day",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"servizi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">What you will find</p><h2 class=\"gc-h2\">To read, understand and pray</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><span class=\"n\">01</span><b>Bible guides</b><ul><li>Where to begin</li><li>How to read a book of the Bible</li><li>Context explained simply</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">02</span><b>Prayer</b><ul><li>An easy method to follow</li><li>Ideas for every day</li><li>Psalms for hard times</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">03</span><b>Bible studies</b><ul><li>A 5-step method</li><li>Paths for beginners</li><li>Questions for home groups</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">04</span><b>Downloads</b><ul><li>Printable study sheets</li><li>Reading plans</li><li>Coming soon</li></ul></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"parola\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Word of the day</p><h2 class=\"gc-h2\">Today's readings and Gospel</h2><p class=\"gc-lead\">Each day the Church offers a passage of Scripture. Read it slowly, then answer with a prayer.</p><div class=\"gc-plat ent-4\"><a class=\"gc-pl\" href=\"https://www.vaticannews.va/en/word-of-the-day/2026/11/29.html\" target=\"_blank\" rel=\"noopener\"><b>Vatican News</b><p>Readings, Gospel and meditation of the day.</p></a><a class=\"gc-pl\" href=\"https://www.vatican.va/\" target=\"_blank\" rel=\"noopener\"><b>Vatican.va</b><p>The official site of the Holy See: documents and texts.</p></a></div></div></section></div>"
   },
   {
-    "id": "perchi",
-    "nome": "Per chi",
+    "id": "percorsi",
+    "nome": "Paths",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"perchi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Who it is for</p><h2 class=\"gc-h2\">For those seeking God and those who have walked with him for years</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><b>Beginners</b><ul><li>Never read the Bible</li><li>Looking for a place to start</li></ul></div><div class=\"gc-pl ent-pl\"><b>Going deeper</b><ul><li>Want to study a whole book</li><li>Looking for a clear method</li></ul></div><div class=\"gc-pl ent-pl\"><b>Families</b><ul><li>Reading with the children</li><li>A shared moment of prayer</li></ul></div><div class=\"gc-pl ent-pl\"><b>Home groups</b><ul><li>Questions for meetings</li><li>Multi-week paths</li></ul></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"percorsi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Where to start</p><h2 class=\"gc-h2\">Four ways to grow in faith</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><span class=\"n\">01</span><b>The Bible</b><ul><li>Where to start</li><li>How to read a book of the Bible</li><li>Context made simple</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">02</span><b>Prayer</b><ul><li>An easy method</li><li>The Psalms</li><li>Praying every day</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">03</span><b>Liturgical year</b><ul><li>Advent and Christmas</li><li>Lent and Easter</li><li>Feasts of the saints</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">04</span><b>Christian life</b><ul><li>Family and community</li><li>Forgiveness and hope</li><li>Serving others</li></ul></div></div></div></section></div>"
   },
   {
-    "id": "metodo",
-    "nome": "Come usare il sito",
+    "id": "preghiere",
+    "nome": "Prayers",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"metodo\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">How to use the site</p><h2 class=\"gc-h2\">Even just ten minutes a day</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl\"><span class=\"n\">01</span><b>Pick a book</b><p>To begin, the Gospel of Mark or John works well.</p></div><div class=\"gc-pl\"><span class=\"n\">02</span><b>Read a passage</b><p>One chapter or less, without rushing.</p></div><div class=\"gc-pl\"><span class=\"n\">03</span><b>Answer with a prayer</b><p>Give thanks, ask, confess: in your own words.</p></div><div class=\"gc-pl\"><span class=\"n\">04</span><b>Put it into practice</b><p>Choose one concrete thing to do today.</p></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"preghiere\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Essential prayers</p><h2 class=\"gc-h2\">The words Christians have always prayed</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><span class=\"n\">01</span><b>Our Father</b><ul><li>The prayer Jesus taught</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">02</span><b>Creed</b><ul><li>The profession of faith</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">03</span><b>Psalms</b><ul><li>For every season of life</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">04</span><b>Blessing</b><ul><li>To open and close the day</li></ul></div></div></div></section></div>"
   },
   {
     "id": "avvisi",

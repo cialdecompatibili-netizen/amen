@@ -10,8 +10,6 @@
 main:
   - title: "Home"
     url: /
-  - title: "Studi biblici"
-    url: /studi-biblici/
   - title: "Blog"
     url: /blog/
   - title: "Chi siamo"

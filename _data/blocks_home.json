@@ -3,31 +3,31 @@
     "id": "hero",
     "nome": "Hero",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Fede · Bibbia · Preghiera</p><h1 class=\"gc-h1\">La Parola di Dio, <em>spiegata con semplicità.</em></h1><p class=\"gc-lead\">Guide per leggere la Bibbia, imparare a pregare e crescere nella fede, giorno dopo giorno. Gratuite, in italiano e in inglese.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/studi-biblici/\">Inizia da qui</a><a class=\"gc-btn gc-btn-o\" href=\"__BASEURL__/blog/\">Leggi le guide</a></div></div><div class=\"ent-cycle\"><div><b>Leggi</b><span>Un brano alla volta, con calma</span></div><div><b>Capisci</b><span>Chi scrive, a chi e in quale contesto</span></div><div><b>Prega</b><span>Rispondi a Dio con parole tue</span></div><div><b>Vivi</b><span>Un passo concreto per oggi</span></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Fede · Bibbia · Preghiera</p><h1 class=\"gc-h1\">Il Vangelo, la preghiera, <em>la vita cristiana.</em></h1><p class=\"gc-lead\">Un punto di riferimento chiaro per leggere la Parola, pregare ogni giorno e vivere l'anno liturgico. Gratis, in italiano e in inglese.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"#parola\">Parola del giorno</a><a class=\"gc-btn gc-btn-o\" href=\"__BASEURL__/blog/\">Leggi gli articoli</a></div></div><div class=\"ent-cycle\"><div><b>Parola</b><span>Il Vangelo di ogni giorno</span></div><div><b>Preghiera</b><span>Parole semplici per pregare</span></div><div><b>Anno liturgico</b><span>Avvento, Natale, Quaresima, Pasqua</span></div><div><b>Vita cristiana</b><span>Un passo concreto per oggi</span></div></div></div></section></div>"
   },
   {
-    "id": "contesto",
-    "nome": "In breve",
+    "id": "avvento",
+    "nome": "Avvento",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"contesto\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">In breve</p><h2 class=\"gc-h2\">Perché Amen</h2><p class=\"gc-lead\">Un punto di partenza chiaro per chi si avvicina alla Bibbia, senza gergo e senza fretta.</p><div class=\"ent-stats\"><div><b>Gratis</b><span>Guide e articoli senza costi</span></div><div><b>2 lingue</b><span>Italiano e inglese</span></div><div><b>Semplice</b><span>Per chi inizia e per chi approfondisce</span></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"avvento\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Tempo liturgico</p><h2 class=\"gc-h2\">Avvento: l'attesa del Natale</h2><p class=\"gc-lead\">Il primo periodo dell'anno liturgico inizia oggi, domenica 29 novembre 2026, e conduce al Natale del 25 dicembre. Quattro settimane per prepararsi.</p><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><span class=\"n\">01</span><b>Prima settimana</b><ul><li>Vegliare e attendere</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">02</span><b>Seconda settimana</b><ul><li>Preparare la via</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">03</span><b>Terza settimana</b><ul><li>La gioia dell'attesa</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">04</span><b>Quarta settimana</b><ul><li>Alle porte del Natale</li></ul></div></div></div></section></div>"
   },
   {
-    "id": "servizi",
-    "nome": "Cosa trovi",
+    "id": "parola",
+    "nome": "Parola del giorno",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"servizi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Cosa trovi</p><h2 class=\"gc-h2\">Per leggere, capire e pregare</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><span class=\"n\">01</span><b>Guide alla Bibbia</b><ul><li>Da dove iniziare</li><li>Come leggere un libro biblico</li><li>Il contesto spiegato semplice</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">02</span><b>Preghiera</b><ul><li>Un metodo facile da seguire</li><li>Spunti per ogni giorno</li><li>Salmi per i momenti difficili</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">03</span><b>Studi biblici</b><ul><li>Un metodo in 5 passi</li><li>Percorsi per chi inizia</li><li>Domande per i gruppi di casa</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">04</span><b>Risorse da scaricare</b><ul><li>Schede di studio stampabili</li><li>Piani di lettura</li><li>In arrivo</li></ul></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"parola\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Parola del giorno</p><h2 class=\"gc-h2\">Le letture e il Vangelo di oggi</h2><p class=\"gc-lead\">Ogni giorno la Chiesa propone un brano della Scrittura. Leggilo con calma, poi rispondi con una preghiera.</p><div class=\"gc-plat ent-4\"><a class=\"gc-pl\" href=\"https://www.vaticannews.va/it.html\" target=\"_blank\" rel=\"noopener\"><b>Vatican News</b><p>Letture, Vangelo e meditazione del giorno.</p></a><a class=\"gc-pl\" href=\"https://www.vatican.va/\" target=\"_blank\" rel=\"noopener\"><b>Vatican.va</b><p>Il sito ufficiale della Santa Sede: documenti e testi.</p></a></div></div></section></div>"
   },
   {
-    "id": "perchi",
-    "nome": "Per chi",
+    "id": "percorsi",
+    "nome": "Percorsi",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"perchi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">A chi è utile</p><h2 class=\"gc-h2\">Per chi cerca Dio e per chi cammina da tempo</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><b>Chi inizia</b><ul><li>Non ha mai letto la Bibbia</li><li>Cerca da dove cominciare</li></ul></div><div class=\"gc-pl ent-pl\"><b>Chi vuole approfondire</b><ul><li>Vuole studiare un libro intero</li><li>Cerca un metodo chiaro</li></ul></div><div class=\"gc-pl ent-pl\"><b>Famiglie</b><ul><li>Leggere insieme ai figli</li><li>Un momento di preghiera condiviso</li></ul></div><div class=\"gc-pl ent-pl\"><b>Gruppi di casa</b><ul><li>Domande per gli incontri</li><li>Percorsi a più settimane</li></ul></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"percorsi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Da dove iniziare</p><h2 class=\"gc-h2\">Quattro strade per crescere nella fede</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><span class=\"n\">01</span><b>La Bibbia</b><ul><li>Da dove iniziare</li><li>Come leggere un libro biblico</li><li>Il contesto spiegato semplice</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">02</span><b>La preghiera</b><ul><li>Un metodo facile</li><li>I Salmi</li><li>Pregare ogni giorno</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">03</span><b>L'anno liturgico</b><ul><li>Avvento e Natale</li><li>Quaresima e Pasqua</li><li>Le feste dei santi</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">04</span><b>La vita cristiana</b><ul><li>Famiglia e comunità</li><li>Perdono e speranza</li><li>Servizio al prossimo</li></ul></div></div></div></section></div>"
   },
   {
-    "id": "metodo",
-    "nome": "Come usare il sito",
+    "id": "preghiere",
+    "nome": "Preghiere",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"metodo\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Come usare il sito</p><h2 class=\"gc-h2\">Anche solo dieci minuti al giorno</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl\"><span class=\"n\">01</span><b>Scegli un libro</b><p>Per cominciare vanno bene il Vangelo di Marco o quello di Giovanni.</p></div><div class=\"gc-pl\"><span class=\"n\">02</span><b>Leggi un brano</b><p>Un capitolo o meno, senza correre.</p></div><div class=\"gc-pl\"><span class=\"n\">03</span><b>Rispondi con una preghiera</b><p>Ringrazia, chiedi, confessa: con parole tue.</p></div><div class=\"gc-pl\"><span class=\"n\">04</span><b>Metti in pratica</b><p>Scegli una cosa concreta da fare oggi.</p></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"preghiere\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Preghiere fondamentali</p><h2 class=\"gc-h2\">Le parole che i cristiani pregano da sempre</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><span class=\"n\">01</span><b>Padre nostro</b><ul><li>La preghiera insegnata da Gesù</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">02</span><b>Credo</b><ul><li>La professione della fede</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">03</span><b>Salmi</b><ul><li>Per ogni stagione della vita</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">04</span><b>Benedizione</b><ul><li>Per aprire e chiudere la giornata</li></ul></div></div></div></section></div>"
   },
   {
     "id": "avvisi",
