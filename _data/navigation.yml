@@ -10,12 +10,10 @@
 main:
   - title: "Home"
     url: /
-  - title: "Servizi"
-    url: /servizi/
+  - title: "Studi biblici"
+    url: /studi-biblici/
   - title: "Blog"
     url: /blog/
-  - title: "Shop"
-    url: /negozio/
   - title: "Chi siamo"
     url: /chi-siamo/
   - title: "Contatti"

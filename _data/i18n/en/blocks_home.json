@@ -3,42 +3,42 @@
     "id": "hero",
     "nome": "Hero",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Your field, in a few words</p><h1 class=\"gc-h1\">Say what you do in one line, <em>no jargon.</em></h1><p class=\"gc-lead\">Tell visitors in a couple of lines who you are, what problem you solve and for whom. Write it the way you would say it to a client in person: simple and direct.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/en/contact/\">Get in touch</a><a class=\"gc-btn gc-btn-o\" href=\"__BASEURL__/en/services/\">See what we do</a></div></div><div class=\"ent-cycle\"><div><b>Tell us what you need</b><span>No strings attached, even just to work out where to start</span></div><div><b>We suggest a solution</b><span>Clear, with timing and costs agreed upfront</span></div><div><b>We get to work</b><span>We keep you posted at every step</span></div><div><b>Delivery and support</b><span>We are still around afterwards</span></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Faith · Bible · Prayer</p><h1 class=\"gc-h1\">God's Word, <em>explained simply.</em></h1><p class=\"gc-lead\">Guides to reading the Bible, learning to pray and growing in faith, day by day. Free, in Italian and English.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/en/bible-studies/\">Start here</a><a class=\"gc-btn gc-btn-o\" href=\"__BASEURL__/en/blog/\">Read the guides</a></div></div><div class=\"ent-cycle\"><div><b>Read</b><span>One passage at a time, calmly</span></div><div><b>Understand</b><span>Who wrote it, to whom and in what context</span></div><div><b>Pray</b><span>Answer God in your own words</span></div><div><b>Live</b><span>One practical step for today</span></div></div></div></section></div>"
   },
   {
     "id": "contesto",
-    "nome": "Context",
+    "nome": "In breve",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"contesto\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">A few numbers</p><h2 class=\"gc-h2\">Why it matters</h2><p class=\"gc-lead\">One sentence setting the scene, with a real figure and its source. If you have none, remove this strip.</p><div class=\"ent-stats\"><div><b>00</b><span>Figure to add</span></div><div><b>00</b><span>Figure to add</span></div><div><b>00</b><span>Figure to add</span></div></div><p class=\"ent-src\">Source: say where the figure comes from.</p></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"contesto\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">At a glance</p><h2 class=\"gc-h2\">Why Amen</h2><p class=\"gc-lead\">A clear starting point for anyone approaching the Bible, without jargon and without hurry.</p><div class=\"ent-stats\"><div><b>Free</b><span>Guides and articles at no cost</span></div><div><b>2 languages</b><span>Italian and English</span></div><div><b>Simple</b><span>For beginners and for those going deeper</span></div></div></div></section></div>"
   },
   {
     "id": "servizi",
-    "nome": "Services",
+    "nome": "Cosa trovi",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"servizi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">What we do</p><h2 class=\"gc-h2\">How we can help</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><span class=\"n\">01</span><b>The main service</b><ul><li>What it includes</li><li>Who it is for</li><li>What you get</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">02</span><b>A second service</b><ul><li>What it includes</li><li>Who it is for</li><li>What you get</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">03</span><b>A third service</b><ul><li>What it includes</li><li>Who it is for</li><li>What you get</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">04</span><b>A fourth service</b><ul><li>What it includes</li><li>Who it is for</li><li>What you get</li></ul></div></div><p style=\"margin-top:1.6rem\"><a class=\"gc-link\" href=\"__BASEURL__/en/services/\">See all our services</a></p></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"servizi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">What you will find</p><h2 class=\"gc-h2\">To read, understand and pray</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><span class=\"n\">01</span><b>Bible guides</b><ul><li>Where to begin</li><li>How to read a book of the Bible</li><li>Context explained simply</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">02</span><b>Prayer</b><ul><li>An easy method to follow</li><li>Ideas for every day</li><li>Psalms for hard times</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">03</span><b>Bible studies</b><ul><li>A 5-step method</li><li>Paths for beginners</li><li>Questions for home groups</li></ul></div><div class=\"gc-pl ent-pl\"><span class=\"n\">04</span><b>Downloads</b><ul><li>Printable study sheets</li><li>Reading plans</li><li>Coming soon</li></ul></div></div></div></section></div>"
   },
   {
     "id": "perchi",
-    "nome": "Who we work for",
+    "nome": "Per chi",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"perchi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Who we help</p><h2 class=\"gc-h2\">Who works well with us</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><b>Individuals</b><ul><li>A situation where people often look for us</li><li>A typical request</li></ul></div><div class=\"gc-pl ent-pl\"><b>Professionals</b><ul><li>A situation where people often look for us</li><li>A typical request</li></ul></div><div class=\"gc-pl ent-pl\"><b>Small businesses</b><ul><li>A situation where people often look for us</li><li>A typical request</li></ul></div><div class=\"gc-pl ent-pl\"><b>Organisations and associations</b><ul><li>A situation where people often look for us</li><li>A typical request</li></ul></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"perchi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Who it is for</p><h2 class=\"gc-h2\">For those seeking God and those who have walked with him for years</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><b>Beginners</b><ul><li>Never read the Bible</li><li>Looking for a place to start</li></ul></div><div class=\"gc-pl ent-pl\"><b>Going deeper</b><ul><li>Want to study a whole book</li><li>Looking for a clear method</li></ul></div><div class=\"gc-pl ent-pl\"><b>Families</b><ul><li>Reading with the children</li><li>A shared moment of prayer</li></ul></div><div class=\"gc-pl ent-pl\"><b>Home groups</b><ul><li>Questions for meetings</li><li>Multi-week paths</li></ul></div></div></div></section></div>"
   },
   {
     "id": "metodo",
-    "nome": "How we work",
+    "nome": "Come usare il sito",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"metodo\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">How we work</p><h2 class=\"gc-h2\">From the first call to delivery</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl\"><span class=\"n\">01</span><b>We talk</b><p>We listen to what you need, no commitment.</p></div><div class=\"gc-pl\"><span class=\"n\">02</span><b>We send a proposal</b><p>Clear timing and costs before we begin.</p></div><div class=\"gc-pl\"><span class=\"n\">03</span><b>We get to work</b><p>We keep you updated along the way.</p></div><div class=\"gc-pl\"><span class=\"n\">04</span><b>We deliver and stay available</b><p>If you need anything afterwards, we are here.</p></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"metodo\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">How to use the site</p><h2 class=\"gc-h2\">Even just ten minutes a day</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl\"><span class=\"n\">01</span><b>Pick a book</b><p>To begin, the Gospel of Mark or John works well.</p></div><div class=\"gc-pl\"><span class=\"n\">02</span><b>Read a passage</b><p>One chapter or less, without rushing.</p></div><div class=\"gc-pl\"><span class=\"n\">03</span><b>Answer with a prayer</b><p>Give thanks, ask, confess: in your own words.</p></div><div class=\"gc-pl\"><span class=\"n\">04</span><b>Put it into practice</b><p>Choose one concrete thing to do today.</p></div></div></div></section></div>"
   },
   {
     "id": "avvisi",
     "nome": "Blog",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"avvisi\"><div class=\"gc-wrap gc-2c\"><div><p class=\"gc-eyebrow\">From the blog</p><h2 class=\"gc-h2\">Things you might find useful</h2><p class=\"gc-lead\">Short guides and news, written in plain language.</p><a class=\"gc-btn gc-btn-k\" href=\"__BASEURL__/en/blog/\">Go to the blog</a></div><div class=\"gc-pl\"><span class=\"n\">LATEST ARTICLE</span><b>The title of your latest article</b><p>A couple of lines to make people want to read it.</p></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"avvisi\"><div class=\"gc-wrap gc-2c\"><div><p class=\"gc-eyebrow\">From the blog</p><h2 class=\"gc-h2\">Guides to start with</h2><p class=\"gc-lead\">Short articles on reading the Bible and praying, written simply.</p><a class=\"gc-btn gc-btn-k\" href=\"__BASEURL__/en/blog/\">Go to the blog</a></div><div class=\"gc-pl\"><span class=\"n\">READ THIS FIRST</span><b>Where to start reading the Bible</b><p>Which book to open first and how to go on without getting lost.</p></div></div></section></div>"
   },
   {
     "id": "contatti",
-    "nome": "Contact",
+    "nome": "Contatti",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-dark\" id=\"contatti\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Contact</p><h2 class=\"gc-h2\">Let&#39;s talk</h2><p class=\"gc-lead\">Tell us what you need and we will get back to you as soon as we can.</p><a class=\"gc-btn\" href=\"__BASEURL__/en/contact/\">Get in touch</a></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-dark\" id=\"contatti\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Contact</p><h2 class=\"gc-h2\">Write to us</h2><p class=\"gc-lead\">Do you have a question about the Bible or a topic to suggest? Write to us and we will reply as soon as we can.</p><a class=\"gc-btn\" href=\"__BASEURL__/en/contact/\">Write to us</a></div></section></div>"
   }
 ]
