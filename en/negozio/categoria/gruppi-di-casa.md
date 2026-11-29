@@ -8,4 +8,5 @@ lang: en
 locale: en
 ref: shop-cat-gruppi-di-casa
 tr: tradotto
+tr_hash: 45h
 ---

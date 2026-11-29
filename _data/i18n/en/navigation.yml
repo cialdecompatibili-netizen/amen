@@ -7,5 +7,7 @@ main:
     url: /en/shop/
   - title: "About us"
     url: /en/about-us/
+  - title: "Support"
+    url: /en/support/
   - title: "Contact"
     url: /en/contact/

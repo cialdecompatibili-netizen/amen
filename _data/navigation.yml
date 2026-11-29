@@ -16,5 +16,7 @@ main:
     url: /negozio/
   - title: "Chi siamo"
     url: /chi-siamo/
+  - title: "Sostieni"
+    url: /sostieni/
   - title: "Contatti"
     url: /contatti/
