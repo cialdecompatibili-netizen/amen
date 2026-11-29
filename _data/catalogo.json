@@ -254,7 +254,7 @@
       "nome": "Cero per il battesimo con croce dorata",
       "categoria": "chiese-candele",
       "tipo": "fisico",
-      "prezzo_centesimi": 1600,
+      "prezzo_centesimi": 800,
       "icona": "🕯️",
       "immagine": "assets/foto/products/cero-battesimo.jpg",
       "visibile": true,
@@ -426,6 +426,222 @@
         "en": {
           "nome": "Bookmarks with tassel (10 pieces)",
           "descrizione": "Ten cream bookmarks with a tassel."
+        }
+      }
+    },
+    {
+      "id": "cero-pasquale-80x8",
+      "nome": "Cero pasquale 80x8 cm con croce rossa e spighe",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 11900,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/cero-pasquale-80x8.jpg",
+      "visibile": true,
+      "descrizione": "Cero pasquale bianco 80x8 cm con croce rossa e spighe di grano in rilievo.",
+      "descrizione_completa": "Cero pasquale bianco nel formato 80x8 cm, con croce rossa e spighe di grano in rilievo di cera. Per la Veglia pasquale, per i battesimi e per le esequie. Sono disponibili anche altri formati, come il 120 cm.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Paschal candle 80x8 cm with red cross and wheat ears",
+          "descrizione": "White Paschal candle 80x8 cm with a red cross and wheat ears in wax relief."
+        }
+      }
+    },
+    {
+      "id": "candela-altare-croce-40x6",
+      "nome": "Candela d'altare con croce 40x6 cm",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 5500,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/candela-altare-croce-40x6.jpg",
+      "visibile": true,
+      "descrizione": "Candela d'altare color avorio 40x6 cm con croce decorata.",
+      "descrizione_completa": "Candela d'altare color avorio nel formato 40x6 cm, decorata con una croce. Si usa durante la Messa e nelle celebrazioni di festa.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Altar candle with cross 40x6 cm",
+          "descrizione": "Ivory altar candle 40x6 cm with a decorated cross."
+        }
+      }
+    },
+    {
+      "id": "lumino-santissimo",
+      "nome": "Lumino del Santissimo",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 550,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/lumino-santissimo.jpg",
+      "visibile": true,
+      "descrizione": "Candela rossa in contenitore per la lampada del Santissimo.",
+      "descrizione_completa": "Candela rossa in contenitore, pensata per la lampada del Santissimo Sacramento. Un consumo continuo per ogni chiesa, adatto ad acquisti a scorta.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Sanctuary lamp candle",
+          "descrizione": "Red candle in a container for the sanctuary lamp."
+        }
+      }
+    },
+    {
+      "id": "candela-cresima-30",
+      "nome": "Candela per la cresima, 30 cm",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 400,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/candela-cresima-30.jpg",
+      "visibile": true,
+      "descrizione": "Candela sottile bianca da 30 cm per la cresima.",
+      "descrizione_completa": "Candela sottile bianca da 30 cm, nello stile del cero a candela affusolata. Si usa nella celebrazione della cresima e come ricordo.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Confirmation candle, 30 cm",
+          "descrizione": "Slim white taper candle, 30 cm, for confirmation."
+        }
+      }
+    },
+    {
+      "id": "accendicero-antivento-40",
+      "nome": "Accendicero antivento con piattino, 40 cm",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 350,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/accendicero-antivento-40.jpg",
+      "visibile": true,
+      "descrizione": "Cero accendino in cera bianca da 40 cm con piattino raccogli-gocce.",
+      "descrizione_completa": "Accendicero in cera bianca, lungo 40 cm, con un piattino che raccoglie le gocce. Serve ai ministranti e al sacrestano per accendere le candele dell'altare.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Windproof candle lighter with drip disc, 40 cm",
+          "descrizione": "White wax candle lighter, 40 cm, with a drip disc."
+        }
+      }
+    },
+    {
+      "id": "torcia-juta-antivento-90",
+      "nome": "Torcia antivento in paraffina e juta, 90 cm",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 900,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/torcia-juta-antivento-90.jpg",
+      "visibile": true,
+      "descrizione": "Torcia lunga 90 cm in paraffina e juta, per le processioni.",
+      "descrizione_completa": "Torcia antivento in paraffina rivestita di juta, lunga 90 cm. Si usa nelle processioni e nelle veglie all'aperto.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Windproof paraffin and jute torch, 90 cm",
+          "descrizione": "90 cm paraffin torch wrapped in jute, for processions."
+        }
+      }
+    },
+    {
+      "id": "votive-bianche-10kg",
+      "nome": "Candele votive bianche 24x1,5 cm, 10 kg (316 pezzi)",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 10900,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/votive-bianche-10kg.jpg",
+      "visibile": true,
+      "descrizione": "Cartone da 10 kg di candele votive bianche, circa 316 pezzi.",
+      "descrizione_completa": "Cartone da 10 kg di candele votive bianche nel formato 24x1,5 cm, circa 316 pezzi. Pensato per le parrocchie e i santuari che ne consumano ogni settimana, con un prezzo al pezzo molto basso.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "White votive candles 24x1.5 cm, 10 kg (316 pcs)",
+          "descrizione": "10 kg carton of white votive candles, about 316 pieces."
+        }
+      }
+    },
+    {
+      "id": "votiva-rossa-4gg",
+      "nome": "Candela votiva rossa in vetro, 4 giorni",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 700,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/votiva-rossa-4gg.jpg",
+      "visibile": true,
+      "descrizione": "Candela votiva rossa in bicchiere di vetro, dura circa 4 giorni.",
+      "descrizione_completa": "Candela votiva rossa in un bicchiere di vetro alto 20 cm, con una durata di circa 4 giorni. Per le cappelle, i cimiteri e la preghiera in casa.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Red votive candle in glass, 4 days",
+          "descrizione": "Red votive candle in a tall glass cup, about 4 days burn time."
+        }
+      }
+    },
+    {
+      "id": "stola-croce-pesci",
+      "nome": "Stola sacerdotale con croce e pesci ricamati",
+      "categoria": "chiese-paramenti",
+      "tipo": "fisico",
+      "prezzo_centesimi": 4900,
+      "icona": "⛪",
+      "immagine": "assets/foto/products/stola-croce-pesci.jpg",
+      "visibile": true,
+      "descrizione": "Stola in poliestere con croce e pesci ricamati in grigio e oro.",
+      "descrizione_completa": "Stola sacerdotale in poliestere con un ricamo di croce e pesci nei toni del grigio e dell'oro. Per ogni celebrazione, in un modello semplice e sobrio.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Priest stole with embroidered cross and fish",
+          "descrizione": "Polyester priest stole with an embroidered cross and fish in grey and gold."
+        }
+      }
+    },
+    {
+      "id": "stola-4-colori",
+      "nome": "Stola sacerdotale nei quattro colori liturgici",
+      "categoria": "chiese-paramenti",
+      "tipo": "fisico",
+      "prezzo_centesimi": 18900,
+      "icona": "⛪",
+      "immagine": "assets/foto/products/stola-4-colori.jpg",
+      "visibile": true,
+      "descrizione": "Stola con simboli liturgici (pane, pesci, croce) in verde, rosso, avorio e viola.",
+      "descrizione_completa": "Stola sacerdotale con i simboli del pane, dei pesci e della croce, ricamata con filo dorato. Si trova nei quattro colori liturgici: verde, rosso, avorio e viola.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Priest stole in the four liturgical colors",
+          "descrizione": "Stole with bread, fish and cross symbols, in green, red, ivory and purple."
+        }
+      }
+    },
+    {
+      "id": "casula-stola",
+      "nome": "Casula sacerdotale con stola coordinata",
+      "categoria": "chiese-paramenti",
+      "tipo": "fisico",
+      "prezzo_centesimi": 19000,
+      "icona": "⛪",
+      "immagine": "assets/foto/products/casula-stola.jpg",
+      "visibile": true,
+      "descrizione": "Casula con ricamo a croce sul davanti e sul dietro, con stola coordinata.",
+      "descrizione_completa": "Casula sacerdotale con ricamo a croce, uva e spighe, consegnata con la stola coordinata. Il colore si sceglie in base al tempo liturgico.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Priest chasuble with matching stole",
+          "descrizione": "Chasuble with an embroidered cross, grapes and wheat, with a matching stole."
+        }
+      }
+    },
+    {
+      "id": "set-lini-altare",
+      "nome": "Servizio di lini per l'altare (4 pezzi)",
+      "categoria": "chiese-paramenti",
+      "tipo": "fisico",
+      "prezzo_centesimi": 6900,
+      "icona": "⛪",
+      "immagine": "assets/foto/products/set-lini-altare.jpg",
+      "visibile": true,
+      "descrizione": "Set da 4 pezzi di lini per l'altare con piccola croce ricamata.",
+      "descrizione_completa": "Servizio di lini per l'altare in 4 pezzi, con una piccola croce ricamata: copre le necessità della Messa e si consegna in una scatola.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Altar linen set (4 pieces)",
+          "descrizione": "Set of 4 altar linens with a small embroidered cross."
         }
       }
     }
