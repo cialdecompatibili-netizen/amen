@@ -44,3 +44,24 @@ Blog:
     url: /blog/anno-liturgico/
   - title: "Vita cristiana"
     url: /blog/vita-cristiana/
+
+Shop:
+  - title: "Tutte le categorie"
+    url: /negozio/
+  - divider: true
+  - title: "Guide alla Bibbia"
+    url: /negozio/categoria/guide-bibbia/
+  - title: "Piani di lettura"
+    url: /negozio/categoria/piani-lettura/
+  - title: "Preghiera e devozione"
+    url: /negozio/categoria/preghiera/
+  - title: "Avvento e Natale"
+    url: /negozio/categoria/avvento-natale/
+  - title: "Quaresima e Pasqua"
+    url: /negozio/categoria/quaresima-pasqua/
+  - title: "Famiglia e bambini"
+    url: /negozio/categoria/famiglia-bambini/
+  - title: "Gruppi di casa"
+    url: /negozio/categoria/gruppi-di-casa/
+  - title: "Quaderni e journal"
+    url: /negozio/categoria/quaderni/
