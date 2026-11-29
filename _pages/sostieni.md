@@ -38,7 +38,6 @@ permalink: /sostieni/
   <div class="cf-campo"><label for="cf-note">Note (facoltativo)</label><textarea id="cf-note" name="note" rows="3" maxlength="1500" placeholder="Scrivici se hai domande, ad esempio sui lasciti."></textarea></div>
   <div style="position:absolute;left:-9999px;height:0;overflow:hidden" aria-hidden="true"><label for="cf-web">x</label><input type="text" id="cf-web" name="website" tabindex="-1" autocomplete="off"></div>
   <button type="submit" class="cf-btn" id="cf-btn">Voglio sostenere</button>
-  <p class="cf-nota">Per ora non incassiamo online: nessun pagamento parte da questa pagina. I tuoi dati servono solo per risponderti.</p>
   <p id="cf-esito" role="status" aria-live="polite"></p>
 </form>
 </div>

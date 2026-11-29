@@ -42,7 +42,6 @@ tr_hash: l2dw99
   <div class="cf-campo"><label for="cf-note">Notes (optional)</label><textarea id="cf-note" name="note" rows="3" maxlength="1500" placeholder="Write to us if you have questions, for example about bequests."></textarea></div>
   <div style="position:absolute;left:-9999px;height:0;overflow:hidden" aria-hidden="true"><label for="cf-web">x</label><input type="text" id="cf-web" name="website" tabindex="-1" autocomplete="off"></div>
   <button type="submit" class="cf-btn" id="cf-btn">I want to support</button>
-  <p class="cf-nota">For now we do not collect payments online: nothing is charged from this page. Your details are only used to reply to you.</p>
   <p id="cf-esito" role="status" aria-live="polite"></p>
 </form>
 </div>
