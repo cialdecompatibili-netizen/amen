@@ -1,6 +1,23 @@
-# Voci del dropdown Shop nella navbar
-# Editabile dall'admin — si riflette automaticamente sul sito
+# Voci del dropdown Shop nella navbar (tutte le categorie, stile Amazon)
 
-categories: []
+categories:
+  - title: "Tutte le categorie"
+    url: /negozio/
+  - title: "Guide alla Bibbia"
+    url: /negozio/categoria/guide-bibbia/
+  - title: "Piani di lettura"
+    url: /negozio/categoria/piani-lettura/
+  - title: "Preghiera e devozione"
+    url: /negozio/categoria/preghiera/
+  - title: "Avvento e Natale"
+    url: /negozio/categoria/avvento-natale/
+  - title: "Quaresima e Pasqua"
+    url: /negozio/categoria/quaresima-pasqua/
+  - title: "Famiglia e bambini"
+    url: /negozio/categoria/famiglia-bambini/
+  - title: "Gruppi di casa"
+    url: /negozio/categoria/gruppi-di-casa/
+  - title: "Quaderni e journal"
+    url: /negozio/categoria/quaderni/
 
 featured: []

@@ -1,10 +1,13 @@
 ---
 layout: single
-ref: cat-guide
-title: "Guide"
-permalink: /blog/guide/
-categoria: "Guide"
+ref: cat-bibbia
+title: "Bible"
+permalink: /en/blog/bible/
+categoria: "Bible"
 author_profile: false
 classes: wide
+lang: en
+locale: en
+tr: tradotto
 ---
 {% include lista-categoria.html cat=page.categoria %}

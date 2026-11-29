@@ -3,10 +3,10 @@ layout: single
 ref: salmi-per-i-momenti-difficili
 title: "Salmi per i momenti difficili: da dove partire"
 date: 2026-11-29
-permalink: /blog/guide/salmi-per-i-momenti-difficili/
+permalink: /blog/preghiera/salmi-per-i-momenti-difficili/
 excerpt: "Sei Salmi da leggere quando hai paura, sei stanco o ti senti solo."
 categories:
-  - Guide
+  - Preghiera
 ---
 
 I Salmi sono il libro di preghiere della Bibbia. Molti sono scritti da persone nel dolore, e proprio per questo aiutano chi sta attraversando un momento difficile.

@@ -1,14 +1,22 @@
 [
   {
     "nome": "blog",
-    "descrizione": "Novita', approfondimenti e dietro le quinte"
+    "descrizione": "Articoli su Bibbia, preghiera, anno liturgico e vita cristiana"
   },
   {
-    "nome": "Guide",
-    "descrizione": "Istruzioni passo passo, spiegate semplici."
+    "nome": "Bibbia",
+    "descrizione": "Come leggere, capire e studiare la Scrittura."
   },
   {
-    "nome": "Novità",
-    "descrizione": "Aggiornamenti e notizie dal sito."
+    "nome": "Preghiera",
+    "descrizione": "Metodi e parole per pregare ogni giorno."
+  },
+  {
+    "nome": "Anno liturgico",
+    "descrizione": "Avvento, Natale, Quaresima, Pasqua: i tempi della fede."
+  },
+  {
+    "nome": "Vita cristiana",
+    "descrizione": "Famiglia, comunità, perdono e servizio."
   }
 ]

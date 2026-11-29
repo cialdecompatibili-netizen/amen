@@ -3,10 +3,10 @@ layout: single
 ref: da-dove-iniziare-a-leggere-la-bibbia
 title: "Da dove iniziare a leggere la Bibbia"
 date: 2026-11-27
-permalink: /blog/guide/da-dove-iniziare-a-leggere-la-bibbia/
+permalink: /blog/bibbia/da-dove-iniziare-a-leggere-la-bibbia/
 excerpt: "Quale libro aprire per primo e come procedere senza perdersi, anche se non l'hai mai letta."
 categories:
-  - Guide
+  - Bibbia
 ---
 
 La Bibbia non è un romanzo da leggere dall'inizio alla fine: è una raccolta di 66 libri (nelle Bibbie evangeliche) scritti in epoche diverse. Per questo conviene scegliere bene il punto di partenza.
@@ -30,4 +30,4 @@ Una traduzione in italiano corrente, come la Traduzione Interconfessionale in Li
 - Chiediti: *che cosa dice questo brano su Dio? E su di me?*
 - Concludi con una breve preghiera.
 
-Quando vorrai andare più a fondo, trovi un metodo nella guida [Come fare uno studio biblico da soli]({{ '/blog/guide/studio-biblico-da-soli-in-5-passi/' | relative_url }}).
+Quando vorrai andare più a fondo, trovi un metodo nella guida [Come fare uno studio biblico da soli]({{ '/blog/bibbia/studio-biblico-da-soli-in-5-passi/' | relative_url }}).

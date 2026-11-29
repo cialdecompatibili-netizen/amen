@@ -3,6 +3,8 @@ main:
     url: /en/
   - title: "Blog"
     url: /en/blog/
+  - title: "Shop"
+    url: /en/shop/
   - title: "About us"
     url: /en/about-us/
   - title: "Contact"

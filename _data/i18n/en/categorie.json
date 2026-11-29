@@ -1,14 +1,22 @@
 [
   {
     "nome": "blog",
-    "descrizione": "News, insights and behind the scenes"
+    "descrizione": "Articles on the Bible, prayer, the liturgical year and Christian life"
   },
   {
-    "nome": "Guides",
-    "descrizione": "Step-by-step instructions, explained simply."
+    "nome": "Bible",
+    "descrizione": "How to read, understand and study Scripture."
   },
   {
-    "nome": "News",
-    "descrizione": "Updates and news from the site."
+    "nome": "Prayer",
+    "descrizione": "Methods and words for praying every day."
+  },
+  {
+    "nome": "Liturgical year",
+    "descrizione": "Advent, Christmas, Lent, Easter: the seasons of faith."
+  },
+  {
+    "nome": "Christian life",
+    "descrizione": "Family, community, forgiveness and service."
   }
 ]

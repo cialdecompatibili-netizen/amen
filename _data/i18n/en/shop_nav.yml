@@ -1,4 +1,22 @@
-# Shop dropdown entries in the navbar (English)
-categories: []
+# Shop dropdown (English): all categories
+categories:
+  - title: "All categories"
+    url: /en/shop/
+  - title: "Bible guides"
+    url: /en/shop/category/bible-guides/
+  - title: "Reading plans"
+    url: /en/shop/category/reading-plans/
+  - title: "Prayer and devotion"
+    url: /en/shop/category/prayer/
+  - title: "Advent and Christmas"
+    url: /en/shop/category/advent-christmas/
+  - title: "Lent and Easter"
+    url: /en/shop/category/lent-easter/
+  - title: "Family and children"
+    url: /en/shop/category/family-children/
+  - title: "Home groups"
+    url: /en/shop/category/home-groups/
+  - title: "Notebooks and journals"
+    url: /en/shop/category/journals/
 
 featured: []

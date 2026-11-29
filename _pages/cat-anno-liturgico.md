@@ -1,9 +1,9 @@
 ---
 layout: single
-ref: cat-novita
-title: "Novità"
-permalink: /blog/novita/
-categoria: "Novità"
+ref: cat-anno-liturgico
+title: "Anno liturgico"
+permalink: /blog/anno-liturgico/
+categoria: "Anno liturgico"
 author_profile: false
 classes: wide
 ---

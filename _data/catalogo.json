@@ -2,35 +2,85 @@
   "_nota": "Catalogo dello shop (serve solo con ecommerce: true in _config.yml). Prezzi in CENTESIMI. Ogni prodotto/categoria ha anche una pagina in _negozio/ (layout negozio-prodotto con pid=<id>, negozio-categoria con cid=<id>). L'id categoria e' riservato. tipo: digitale (niente spedizione) o fisico. visibile:false nasconde senza cancellare. TRADUZIONI: ogni categoria/prodotto puo' avere \"tr\": {\"en\": {\"nome\": \"...\", \"descrizione\": \"...\", \"descrizione_completa\": \"...\"}}; campo mancante = si usa l'italiano.",
   "categorie": [
     {
-      "nome": "Esempio",
-      "id": "esempio",
-      "icona": "🛍️",
+      "nome": "Guide alla Bibbia",
+      "id": "guide-bibbia",
+      "icona": "📖",
       "tr": {
         "en": {
-          "nome": "Example"
+          "nome": "Bible guides"
+        }
+      }
+    },
+    {
+      "nome": "Piani di lettura",
+      "id": "piani-lettura",
+      "icona": "🗓️",
+      "tr": {
+        "en": {
+          "nome": "Reading plans"
+        }
+      }
+    },
+    {
+      "nome": "Preghiera e devozione",
+      "id": "preghiera",
+      "icona": "🙏",
+      "tr": {
+        "en": {
+          "nome": "Prayer and devotion"
+        }
+      }
+    },
+    {
+      "nome": "Avvento e Natale",
+      "id": "avvento-natale",
+      "icona": "🕯️",
+      "tr": {
+        "en": {
+          "nome": "Advent and Christmas"
+        }
+      }
+    },
+    {
+      "nome": "Quaresima e Pasqua",
+      "id": "quaresima-pasqua",
+      "icona": "✝️",
+      "tr": {
+        "en": {
+          "nome": "Lent and Easter"
+        }
+      }
+    },
+    {
+      "nome": "Famiglia e bambini",
+      "id": "famiglia-bambini",
+      "icona": "👨‍👩‍👧",
+      "tr": {
+        "en": {
+          "nome": "Family and children"
+        }
+      }
+    },
+    {
+      "nome": "Gruppi di casa",
+      "id": "gruppi-di-casa",
+      "icona": "🏠",
+      "tr": {
+        "en": {
+          "nome": "Home groups"
+        }
+      }
+    },
+    {
+      "nome": "Quaderni e journal",
+      "id": "quaderni",
+      "icona": "📓",
+      "tr": {
+        "en": {
+          "nome": "Notebooks and journals"
         }
       }
     }
   ],
-  "prodotti": [
-    {
-      "tipo": "digitale",
-      "id": "prodotto-esempio",
-      "nome": "Prodotto di esempio",
-      "categoria": "esempio",
-      "prezzo_centesimi": 1000,
-      "descrizione": "Descrizione breve del prodotto di esempio.",
-      "descrizione_completa": "Descrizione completa del prodotto.\nOgni riga diventa un paragrafo.",
-      "immagine": "",
-      "icona": "🛍️",
-      "visibile": true,
-      "tr": {
-        "en": {
-          "nome": "Example product",
-          "descrizione": "Short description of the example product.",
-          "descrizione_completa": "Full description of the product.\nEach line becomes a paragraph."
-        }
-      }
-    }
-  ]
+  "prodotti": []
 }

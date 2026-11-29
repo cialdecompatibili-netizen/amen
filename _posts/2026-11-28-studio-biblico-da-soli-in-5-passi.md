@@ -3,10 +3,10 @@ layout: single
 ref: studio-biblico-da-soli-in-5-passi
 title: "Come fare uno studio biblico da soli in 5 passi"
 date: 2026-11-28
-permalink: /blog/guide/studio-biblico-da-soli-in-5-passi/
+permalink: /blog/bibbia/studio-biblico-da-soli-in-5-passi/
 excerpt: "Un metodo semplice per leggere un brano della Bibbia, capirlo e metterlo in pratica."
 categories:
-  - Guide
+  - Bibbia
 ---
 
 Studiare la Bibbia da soli è possibile, con un metodo semplice. Questo funziona per qualsiasi brano.

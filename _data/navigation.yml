@@ -12,6 +12,8 @@ main:
     url: /
   - title: "Blog"
     url: /blog/
+  - title: "Shop"
+    url: /negozio/
   - title: "Chi siamo"
     url: /chi-siamo/
   - title: "Contatti"

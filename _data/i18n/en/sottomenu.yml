@@ -1,1 +1,14 @@
 # English dropdown menus (empty = none). Each key must be IDENTICAL to a title in navigation.yml of this folder.
+
+Blog:
+  - title: "All articles"
+    url: /en/blog/
+  - divider: true
+  - title: "Bible"
+    url: /en/blog/bible/
+  - title: "Prayer"
+    url: /en/blog/prayer/
+  - title: "Liturgical year"
+    url: /en/blog/liturgical-year/
+  - title: "Christian life"
+    url: /en/blog/christian-life/

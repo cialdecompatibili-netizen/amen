@@ -3,10 +3,10 @@ layout: single
 ref: come-pregare-ogni-giorno-metodo-acts
 title: "Come pregare ogni giorno: un metodo in 4 parole"
 date: 2026-11-29
-permalink: /blog/guide/come-pregare-ogni-giorno-metodo-acts/
+permalink: /blog/preghiera/come-pregare-ogni-giorno-metodo-acts/
 excerpt: "Adorazione, confessione, ringraziamento e richiesta: uno schema semplice per non restare senza parole."
 categories:
-  - Guide
+  - Preghiera
 ---
 
 Molti vogliono pregare ma non sanno da dove cominciare. Uno schema diffuso e facile da ricordare è chiamato **ACTS**, dalle iniziali inglesi di quattro parole.

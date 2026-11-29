@@ -31,3 +31,16 @@
 # Per levare una tendina: cancella il blocco, la voce torna un link normale.
 # Documentazione del funzionamento: commento in testa a _includes/masthead.html.
 # =====================================================================================
+
+Blog:
+  - title: "Tutti gli articoli"
+    url: /blog/
+  - divider: true
+  - title: "Bibbia"
+    url: /blog/bibbia/
+  - title: "Preghiera"
+    url: /blog/preghiera/
+  - title: "Anno liturgico"
+    url: /blog/anno-liturgico/
+  - title: "Vita cristiana"
+    url: /blog/vita-cristiana/
