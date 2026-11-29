@@ -644,6 +644,114 @@
           "descrizione": "Set of 4 altar linens with a small embroidered cross."
         }
       }
+    },
+    {
+      "id": "turibolo-navicella",
+      "nome": "Turibolo in ottone con navicella",
+      "categoria": "chiese-arredi",
+      "tipo": "fisico",
+      "prezzo_centesimi": 8900,
+      "icona": "🪑",
+      "immagine": "assets/foto/products/turibolo-navicella.jpg",
+      "visibile": true,
+      "descrizione": "Turibolo in ottone con catenelle e navicella con cucchiaino per l'incenso.",
+      "descrizione_completa": "Turibolo in ottone con catenelle, abbinato alla navicella con cucchiaino per l'incenso. Per le solennità e le processioni.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Brass thurible with incense boat",
+          "descrizione": "Brass thurible with chains and a matching incense boat with spoon."
+        }
+      }
+    },
+    {
+      "id": "calice-patena",
+      "nome": "Calice con patena in ottone dorato",
+      "categoria": "chiese-arredi",
+      "tipo": "fisico",
+      "prezzo_centesimi": 11900,
+      "icona": "🪑",
+      "immagine": "assets/foto/products/calice-patena.jpg",
+      "visibile": true,
+      "descrizione": "Calice in ottone dorato con patena coordinata, linea semplice.",
+      "descrizione_completa": "Calice in ottone dorato con patena coordinata, in una linea semplice e sobria. Per la celebrazione eucaristica.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Gold plated brass chalice with paten",
+          "descrizione": "Gold plated brass chalice with a matching paten, plain design."
+        }
+      }
+    },
+    {
+      "id": "ampolline-vassoio",
+      "nome": "Ampolline in vetro con vassoio",
+      "categoria": "chiese-arredi",
+      "tipo": "fisico",
+      "prezzo_centesimi": 2900,
+      "icona": "🪑",
+      "immagine": "assets/foto/products/ampolline-vassoio.jpg",
+      "visibile": true,
+      "descrizione": "Coppia di ampolline in vetro con tappo e vassoio, per vino e acqua.",
+      "descrizione_completa": "Coppia di ampolline in vetro con tappo e vassoio rotondo, per il vino e l'acqua della Messa.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Glass cruets with tray",
+          "descrizione": "Pair of glass cruets with stoppers and a round tray, for wine and water."
+        }
+      }
+    },
+    {
+      "id": "croce-processione",
+      "nome": "Croce processionale dorata con asta",
+      "categoria": "chiese-arredi",
+      "tipo": "fisico",
+      "prezzo_centesimi": 14900,
+      "icona": "🪑",
+      "immagine": "assets/foto/products/croce-processione.jpg",
+      "visibile": true,
+      "descrizione": "Croce processionale in ottone dorato su asta in legno.",
+      "descrizione_completa": "Croce processionale in ottone dorato montata su un'asta in legno. Per le processioni e per aprire le celebrazioni.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Gilded processional cross with pole",
+          "descrizione": "Gilded brass processional cross on a wooden pole."
+        }
+      }
+    },
+    {
+      "id": "statua-madonna-30",
+      "nome": "Statua della Madonna, 30 cm in resina",
+      "categoria": "chiese-arte",
+      "tipo": "fisico",
+      "prezzo_centesimi": 2500,
+      "icona": "🎨",
+      "immagine": "assets/foto/products/statua-madonna-30.jpg",
+      "visibile": true,
+      "descrizione": "Statua della Madonna a mani giunte, 30 cm, in resina.",
+      "descrizione_completa": "Statua della Madonna a mani giunte, alta 30 cm, in resina con veste bianca e azzurra. Per l'angolo di preghiera in casa o in cappella.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Statue of the Virgin Mary, 30 cm resin",
+          "descrizione": "30 cm resin statue of the Virgin Mary with joined hands."
+        }
+      }
+    },
+    {
+      "id": "crocifisso-legno-30",
+      "nome": "Crocifisso da parete in legno, 30 cm",
+      "categoria": "chiese-arte",
+      "tipo": "fisico",
+      "prezzo_centesimi": 2200,
+      "icona": "🎨",
+      "immagine": "assets/foto/products/crocifisso-legno-30.jpg",
+      "visibile": true,
+      "descrizione": "Crocifisso in legno scuro da 30 cm, con corpo in metallo.",
+      "descrizione_completa": "Crocifisso da parete in legno scuro, alto 30 cm, con piccolo corpo in metallo. Per la casa, l'aula e l'ufficio parrocchiale.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Wooden wall crucifix, 30 cm",
+          "descrizione": "30 cm dark wood wall crucifix with a small metal corpus."
+        }
+      }
     }
   ]
 }
