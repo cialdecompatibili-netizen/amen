@@ -127,3 +127,7 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Si ferma se la repo ha modifiche non committate (foto_sito fa `git add -A`): committarle o usare `--forza`. Se la foto manca non pubblica nulla e lo dice. Opzioni: `--no-foto`, `--no-push`, `--no-api` (watcher Chrome).
 - La foto va online subito: guardarla DOPO su `assets/images/prodotti/<id>.webp` o sul sito e rifarla con `foto_sito.py --repo . --ids <id> --extra "..."` se non va. Dare a Mirco solo l'URL online della categoria e del prodotto.
 - Copia del template: l'originale e' `Desktop\gemini_auto\core\prodotto.py`; se si corregge uno, allineare l'altro.
+
+## Cose che funzionano
+- Tendina Shop nella lingua base: va in _data/sottomenu.yml con chiave Shop (shop_nav.yml non viene letto fuori dalle lingue i18n, il menu resta un link semplice).
+- Script che rigenerano home/blog/shop: Desktop\claudetemp\home_amen_v2.py, blog_shop_amen.py, shop_menu_amen.py (backup in claudetemp\backup_amen_*).
