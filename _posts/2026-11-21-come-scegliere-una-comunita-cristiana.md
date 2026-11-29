@@ -7,6 +7,8 @@ permalink: /blog/vita-cristiana/come-scegliere-una-comunita-cristiana/
 excerpt: "Dieci minuti di osservazione e qualche domanda per capire se una comunità fa per te."
 categories:
   - Vita cristiana
+header:
+  teaser: /assets/images/posts/come-scegliere-una-comunita-cristiana.webp
 ---
 
 Chi si avvicina alla fede o si trasferisce in una nuova città spesso si chiede come trovare una comunità. Non esiste una scelta perfetta, ma alcuni criteri aiutano.

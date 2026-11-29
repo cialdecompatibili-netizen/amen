@@ -7,6 +7,8 @@ permalink: /blog/vita-cristiana/perdonare-da-dove-partire/
 excerpt: "Il perdono è una scelta lunga: qualche punto fermo dal Vangelo e un primo passo concreto."
 categories:
   - Vita cristiana
+header:
+  teaser: /assets/images/posts/perdonare-da-dove-partire.webp
 ---
 
 Il perdono è uno dei temi centrali del Vangelo, ed è anche uno dei più difficili. Non è un sentimento che arriva da solo: è spesso una decisione che si ripete.

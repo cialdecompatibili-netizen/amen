@@ -7,6 +7,8 @@ permalink: /blog/preghiera/pregare-con-i-bambini/
 excerpt: "Idee brevi e realistiche per introdurre la preghiera in famiglia, senza forzare."
 categories:
   - Preghiera
+header:
+  teaser: /assets/images/posts/pregare-con-i-bambini.webp
 ---
 
 Per i bambini la preghiera funziona quando è breve, regolare e legata a momenti che già esistono. Non serve una lezione: bastano pochi minuti e un tono sereno.

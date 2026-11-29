@@ -42,9 +42,9 @@ search: true
 
 # SEO globale
 author:
-  name: "Nome autore"
-  avatar: "/assets/images/autore-segnaposto.svg"
-  bio: "Scrivi qui una breve presentazione dell'autore o del sito: chi sei, di cosa ti occupi e come contattarti."
+  name: "Il parroco"
+  avatar: "/assets/images/parroco.webp"
+  bio: "Accompagno chi vuole leggere la Bibbia e pregare ogni giorno, con parole semplici. Nel negozio trovi guide, piani di lettura e sussidi per l'Avvento pronti da scaricare: scegli quello per te e comincia oggi."
   links:
     - label: "Contatti"
       icon: "fas fa-fw fa-envelope"

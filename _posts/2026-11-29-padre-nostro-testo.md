@@ -8,6 +8,8 @@ description: "Il testo del Padre nostro in italiano e in latino, con il brano di
 excerpt: "Il testo del Padre nostro in italiano e in latino, con il brano di Matteo 6 e le differenze tra le versioni."
 categories:
   - Preghiere
+header:
+  teaser: /assets/images/posts/padre-nostro-testo.webp
 ---
 
 Il Padre nostro è la preghiera che Gesù insegna ai discepoli e che i cristiani di quasi tutte le chiese pregano ogni giorno. Qui trovi il testo, la versione latina e il brano del Vangelo da cui nasce.

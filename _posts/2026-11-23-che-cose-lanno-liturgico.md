@@ -7,6 +7,8 @@ permalink: /blog/anno-liturgico/che-cose-lanno-liturgico/
 excerpt: "I tempi forti della fede cristiana, dall'Avvento alla Pentecoste, in modo semplice."
 categories:
   - Anno liturgico
+header:
+  teaser: /assets/images/posts/che-cose-lanno-liturgico.webp
 ---
 
 L'anno liturgico è il calendario con cui molte chiese cristiane rivivono la vita di Gesù nel corso dell'anno. Non coincide con il calendario civile: comincia con la prima domenica di Avvento, alla fine di novembre o all'inizio di dicembre.

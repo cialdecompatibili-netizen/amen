@@ -7,6 +7,8 @@ permalink: /blog/preghiera/come-pregare-ogni-giorno-metodo-acts/
 excerpt: "Adorazione, confessione, ringraziamento e richiesta: uno schema semplice per non restare senza parole."
 categories:
   - Preghiera
+header:
+  teaser: /assets/images/posts/come-pregare-ogni-giorno-metodo-acts.webp
 ---
 
 Molti vogliono pregare ma non sanno da dove cominciare. Uno schema diffuso e facile da ricordare è chiamato **ACTS**, dalle iniziali inglesi di quattro parole.

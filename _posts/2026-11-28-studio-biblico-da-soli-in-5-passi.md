@@ -7,6 +7,8 @@ permalink: /blog/bibbia/studio-biblico-da-soli-in-5-passi/
 excerpt: "Un metodo semplice per leggere un brano della Bibbia, capirlo e metterlo in pratica."
 categories:
   - Bibbia
+header:
+  teaser: /assets/images/posts/studio-biblico-da-soli-in-5-passi.webp
 ---
 
 Studiare la Bibbia da soli è possibile, con un metodo semplice. Questo funziona per qualsiasi brano.

@@ -7,6 +7,8 @@ permalink: /blog/bibbia/vangelo-di-marco-guida-alla-lettura/
 excerpt: "Il più breve dei quattro Vangeli: 16 capitoli, ritmo veloce, ideale per cominciare."
 categories:
   - Bibbia
+header:
+  teaser: /assets/images/posts/vangelo-di-marco-guida-alla-lettura.webp
 ---
 
 Se non hai mai letto la Bibbia, il Vangelo di Marco è uno dei punti di partenza più comodi: ha 16 capitoli ed è il più breve dei quattro Vangeli. Si legge in poco più di un'ora, a piccole dosi anche in due settimane.

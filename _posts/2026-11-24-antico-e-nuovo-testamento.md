@@ -7,6 +7,8 @@ permalink: /blog/bibbia/antico-e-nuovo-testamento/
 excerpt: "Due parti, un'unica storia: perché la Bibbia si legge insieme e non a pezzi staccati."
 categories:
   - Bibbia
+header:
+  teaser: /assets/images/posts/antico-e-nuovo-testamento.webp
 ---
 
 La Bibbia è divisa in due grandi parti. L'Antico Testamento racconta la storia di Dio con il popolo d'Israele. Il Nuovo Testamento racconta la vita di Gesù e la nascita delle prime comunità cristiane.

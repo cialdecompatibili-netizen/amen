@@ -7,6 +7,8 @@ permalink: /blog/preghiera/padre-nostro-frase-per-frase/
 excerpt: "La preghiera che Gesù ha insegnato ai discepoli, spiegata una riga alla volta."
 categories:
   - Preghiera
+header:
+  teaser: /assets/images/posts/padre-nostro-frase-per-frase.webp
 ---
 
 Il Padre nostro è la preghiera che Gesù insegna ai suoi discepoli. Si trova nel Vangelo di Matteo (capitolo 6) e in forma più breve in quello di Luca (capitolo 11). È usata da quasi tutte le tradizioni cristiane.
