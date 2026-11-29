@@ -82,5 +82,60 @@
       }
     }
   ],
-  "prodotti": []
+  "prodotti": [
+    {
+      "id": "marco-commentato",
+      "nome": "Il Vangelo secondo Marco commentato (PDF)",
+      "categoria": "guide-bibbia",
+      "tipo": "digitale",
+      "prezzo_centesimi": 690,
+      "icona": "📖",
+      "immagine": "assets/foto/products/marco-commentato.jpg",
+      "visibile": true,
+      "descrizione": "Marco in PDF con guida alla lettura, riquadro «In breve» e domande per riflettere a ogni capitolo.",
+      "descrizione_completa": "Il Vangelo secondo Marco, il più breve dei quattro, in un PDF pronto da leggere o stampare.\n\nInclude: introduzione (autore, struttura in tre parti, tre cose da notare), un riquadro «In breve» prima di ognuno dei 16 capitoli, il testo completo e una domanda per riflettere con spazio per scrivere.\n\nIl testo è la Riveduta del 1927, di pubblico dominio: l'italiano è quello di inizio Novecento. Formato PDF A4, consegna via email, uso personale.",
+      "tr": {
+        "en": {
+          "nome": "The Gospel of Mark with reading guide (PDF)",
+          "descrizione": "Mark in PDF with a reading guide, a short summary and a reflection question for every chapter."
+        }
+      }
+    },
+    {
+      "id": "marco-in-4-settimane",
+      "nome": "Marco in 4 settimane: piano di lettura (PDF)",
+      "categoria": "piani-lettura",
+      "tipo": "digitale",
+      "prezzo_centesimi": 390,
+      "icona": "🗓️",
+      "immagine": "assets/foto/products/marco-in-4-settimane.jpg",
+      "visibile": true,
+      "descrizione": "Piano di lettura del Vangelo di Marco in 4 settimane, con una domanda e uno spazio per scrivere ogni giorno.",
+      "descrizione_completa": "Un piano di lettura guidato per leggere il Vangelo secondo Marco in quattro settimane: letture brevi di 5-10 minuti, una domanda al giorno, spazio per gli appunti, giorno di ripasso e preghiera finale.\n\nServe solo una Bibbia (qualsiasi traduzione) e una penna. PDF A4 stampabile, consegna via email, uso personale.",
+      "tr": {
+        "en": {
+          "nome": "Mark in 4 weeks: reading plan (PDF)",
+          "descrizione": "A 4-week reading plan for the Gospel of Mark with a daily question and space to write."
+        }
+      }
+    },
+    {
+      "id": "marco-gruppi-di-casa",
+      "nome": "Marco per gruppi di casa: 8 incontri (PDF)",
+      "categoria": "gruppi-di-casa",
+      "tipo": "digitale",
+      "prezzo_centesimi": 490,
+      "icona": "👥",
+      "immagine": "assets/foto/products/marco-gruppi-di-casa.jpg",
+      "visibile": true,
+      "descrizione": "Guida per gruppi di casa: 8 incontri sul Vangelo di Marco con domande, preghiera e consigli per chi guida.",
+      "descrizione_completa": "Una guida per gruppi di 4-12 persone, a casa, in comunità o online: 8 incontri di circa 60 minuti sul Vangelo secondo Marco.\n\nOgni incontro ha il brano, un'introduzione, quattro domande, un momento di preghiera e un passo concreto per la settimana. In apertura, lo schema dell'incontro e i consigli per chi guida. PDF A4, consegna via email, uso personale.",
+      "tr": {
+        "en": {
+          "nome": "Mark for home groups: 8 meetings (PDF)",
+          "descrizione": "A guide for home groups: 8 meetings on the Gospel of Mark with questions, prayer and tips for leaders."
+        }
+      }
+    }
+  ]
 }
