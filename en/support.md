@@ -5,7 +5,7 @@ ref: sostieni
 permalink: /en/support/
 lang: en
 locale: en
-tr: tradotto
+tr: da_aggiornare
 tr_hash: l2dw99
 ---
 
@@ -43,7 +43,6 @@ tr_hash: l2dw99
   <div style="position:absolute;left:-9999px;height:0;overflow:hidden" aria-hidden="true"><label for="cf-web">x</label><input type="text" id="cf-web" name="website" tabindex="-1" autocomplete="off"></div>
   <button type="submit" class="cf-btn" id="cf-btn">I want to support</button>
   <p class="cf-nota">For now we do not collect payments online: nothing is charged from this page. Your details are only used to reply to you.</p>
-  <p class="cf-nota">Support goes to this project: it is not a donation to a religious body and is not tax deductible. For information about bequests, write to us and we will point you to the right person (a notary or the receiving body).</p>
   <p id="cf-esito" role="status" aria-live="polite"></p>
 </form>
 </div>
