@@ -212,6 +212,222 @@
           "descrizione": "24 small daily activities until Christmas, to print and cut out."
         }
       }
+    },
+    {
+      "id": "lumini-votivi-50",
+      "nome": "Lumini votivi rossi in vetro (50 pezzi)",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 1800,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/lumini-votivi-50.jpg",
+      "visibile": true,
+      "descrizione": "Lumini votivi rossi per la chiesa, in confezione da 50.",
+      "descrizione_completa": "Lumini votivi rossi per il porta-lumini della chiesa e per le ricorrenze. Confezione da 50 pezzi, pensata per le parrocchie che li consumano ogni settimana.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Red glass votive lights (pack of 50)",
+          "descrizione": "Red votive lights for the church, in a pack of 50."
+        }
+      }
+    },
+    {
+      "id": "candele-votive-set",
+      "nome": "Candele in cera avorio (set da 10)",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 1500,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/candele-votive-set.jpg",
+      "visibile": true,
+      "descrizione": "Set da 10 candele sottili color avorio, legate con nastro.",
+      "descrizione_completa": "Dieci candele sottili color avorio per altare laterale, preghiera in casa e piccole celebrazioni. Vengono consegnate legate con un nastro naturale.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Ivory wax candles (set of 10)",
+          "descrizione": "Set of 10 slim ivory candles tied with a ribbon."
+        }
+      }
+    },
+    {
+      "id": "cero-battesimo",
+      "nome": "Cero per il battesimo con croce dorata",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 1600,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/cero-battesimo.jpg",
+      "visibile": true,
+      "descrizione": "Cero bianco con croce dorata, con piattino.",
+      "descrizione_completa": "Cero bianco con una croce dorata, consegnato con un piattino. Adatto al battesimo e come ricordo della cerimonia.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Baptismal candle with golden cross",
+          "descrizione": "White candle with a golden cross, with a dish."
+        }
+      }
+    },
+    {
+      "id": "incenso-carboncini",
+      "nome": "Incenso in grani con turibolo e carboncini",
+      "categoria": "chiese-candele",
+      "tipo": "fisico",
+      "prezzo_centesimi": 1200,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/incenso-carboncini.jpg",
+      "visibile": true,
+      "descrizione": "Grani di incenso con carboncini per il turibolo.",
+      "descrizione_completa": "Grani di incenso e carboncini per il turibolo, per le celebrazioni e le feste liturgiche. Il turibolo è mostrato come esempio di utilizzo.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Incense grains with charcoal discs",
+          "descrizione": "Incense grains and charcoal discs for the censer."
+        }
+      }
+    },
+    {
+      "id": "cassetta-offerte",
+      "nome": "Cassetta per le offerte in legno",
+      "categoria": "chiese-arredi",
+      "tipo": "fisico",
+      "prezzo_centesimi": 3900,
+      "icona": "🪑",
+      "immagine": "assets/foto/products/cassetta-offerte.jpg",
+      "visibile": true,
+      "descrizione": "Cassetta in legno naturale con fessura e chiusura.",
+      "descrizione_completa": "Cassetta per le offerte in legno naturale, con fessura sul coperchio e chiusura. Semplice e sobria, adatta all'ingresso della chiesa o al banco delle offerte.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Wooden donation box",
+          "descrizione": "Natural wood box with a coin slot and latch."
+        }
+      }
+    },
+    {
+      "id": "espositore-foglietti",
+      "nome": "Espositore da tavolo per foglietti e avvisi",
+      "categoria": "chiese-arredi",
+      "tipo": "fisico",
+      "prezzo_centesimi": 2400,
+      "icona": "🪑",
+      "immagine": "assets/foto/products/espositore-foglietti.jpg",
+      "visibile": true,
+      "descrizione": "Espositore in legno per foglietti liturgici e avvisi.",
+      "descrizione_completa": "Espositore da tavolo in legno chiaro per tenere in vista i foglietti della domenica, gli avvisi parrocchiali e i volantini all'ingresso della chiesa.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Tabletop leaflet display stand",
+          "descrizione": "Wooden stand for church leaflets and notices."
+        }
+      }
+    },
+    {
+      "id": "leggio-tavolo",
+      "nome": "Leggio da tavolo in legno",
+      "categoria": "chiese-arredi",
+      "tipo": "fisico",
+      "prezzo_centesimi": 3200,
+      "icona": "🪑",
+      "immagine": "assets/foto/products/leggio-tavolo.jpg",
+      "visibile": true,
+      "descrizione": "Leggio da tavolo in legno per libri e letture.",
+      "descrizione_completa": "Leggio da tavolo in legno naturale per sostenere libri e letture, utile in sacrestia, nelle sale parrocchiali e per la preghiera in casa.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Wooden tabletop lectern",
+          "descrizione": "Natural wood lectern for books and readings."
+        }
+      }
+    },
+    {
+      "id": "tovaglia-altare",
+      "nome": "Tovaglia bianca per altare",
+      "categoria": "chiese-paramenti",
+      "tipo": "fisico",
+      "prezzo_centesimi": 5900,
+      "icona": "⛪",
+      "immagine": "assets/foto/products/tovaglia-altare.jpg",
+      "visibile": true,
+      "descrizione": "Tovaglia bianca per altare con bordo ricamato.",
+      "descrizione_completa": "Tovaglia bianca per l'altare con un delicato bordo ricamato. Si consegna piegata.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "White altar cloth",
+          "descrizione": "White altar cloth with an embroidered border."
+        }
+      }
+    },
+    {
+      "id": "stola-liturgica",
+      "nome": "Stola liturgica avorio con ricami dorati",
+      "categoria": "chiese-paramenti",
+      "tipo": "fisico",
+      "prezzo_centesimi": 8900,
+      "icona": "⛪",
+      "immagine": "assets/foto/products/stola-liturgica.jpg",
+      "visibile": true,
+      "descrizione": "Stola color avorio con croci ricamate in oro.",
+      "descrizione_completa": "Stola liturgica color avorio con croci ricamate in oro e frange, per le celebrazioni nei tempi di festa.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Ivory liturgical stole with gold embroidery",
+          "descrizione": "Ivory stole with gold embroidered crosses."
+        }
+      }
+    },
+    {
+      "id": "stampa-arte-sacra",
+      "nome": "Stampa d'arte “Alba sulla croce”, incorniciata",
+      "categoria": "chiese-arte",
+      "tipo": "fisico",
+      "prezzo_centesimi": 3500,
+      "icona": "🎨",
+      "immagine": "assets/foto/products/stampa-arte-sacra.jpg",
+      "visibile": true,
+      "descrizione": "Stampa artistica con una croce all'alba, in cornice.",
+      "descrizione_completa": "Stampa artistica a tema sacro: una piccola croce sulla collina al sorgere del sole. In cornice, per chiese, sale parrocchiali e per la casa. Soggetti diversi e formati su misura sono disponibili su richiesta.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Art print “Dawn over the cross”, framed",
+          "descrizione": "Art print of a cross at dawn, framed."
+        }
+      }
+    },
+    {
+      "id": "rosario-legno",
+      "nome": "Rosario in legno d'ulivo",
+      "categoria": "preghiera",
+      "tipo": "fisico",
+      "prezzo_centesimi": 900,
+      "icona": "📿",
+      "immagine": "assets/foto/products/rosario-legno.jpg",
+      "visibile": true,
+      "descrizione": "Rosario con grani in legno e croce.",
+      "descrizione_completa": "Rosario con grani in legno e una croce semplice. Un regalo adatto a prime comunioni, cresime e ricorrenze.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Olive-wood rosary",
+          "descrizione": "Rosary with wooden beads and a simple cross."
+        }
+      }
+    },
+    {
+      "id": "segnalibri-preghiera",
+      "nome": "Segnalibri con nappina (10 pezzi)",
+      "categoria": "preghiera",
+      "tipo": "fisico",
+      "prezzo_centesimi": 800,
+      "icona": "🙏",
+      "immagine": "assets/foto/products/segnalibri-preghiera.jpg",
+      "visibile": true,
+      "descrizione": "Dieci segnalibri color crema con nappina.",
+      "descrizione_completa": "Dieci segnalibri color crema con nappina, in cartoncino. Utili per la Bibbia, per il messalino e come piccolo dono nelle parrocchie.\n\nMisure, materiali e disponibilità: scrivici dalla pagina Contatti. Per parrocchie e quantità maggiori prepariamo un preventivo.",
+      "tr": {
+        "en": {
+          "nome": "Bookmarks with tassel (10 pieces)",
+          "descrizione": "Ten cream bookmarks with a tassel."
+        }
+      }
     }
   ]
 }
