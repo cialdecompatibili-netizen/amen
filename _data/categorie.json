@@ -22,5 +22,13 @@
   {
     "nome": "Preghiere",
     "descrizione": "I testi delle preghiere cristiane, da leggere e da pregare."
+  },
+  {
+    "nome": "Notizie",
+    "descrizione": "Le notizie dal mondo cristiano e dalla Chiesa."
+  },
+  {
+    "nome": "Vaticano",
+    "descrizione": "Il Papa, la Santa Sede e lo Stato della Città del Vaticano spiegati con parole semplici."
   }
 ]

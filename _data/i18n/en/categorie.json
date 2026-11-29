@@ -22,5 +22,13 @@
   {
     "nome": "Prayers",
     "descrizione": "The texts of Christian prayers, to read and to pray."
+  },
+  {
+    "nome": "News",
+    "descrizione": "News from the Christian world and the Church."
+  },
+  {
+    "nome": "Vatican",
+    "descrizione": "The Pope, the Holy See and Vatican City State explained in plain words."
   }
 ]
