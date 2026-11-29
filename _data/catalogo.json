@@ -80,6 +80,46 @@
           "nome": "Notebooks and journals"
         }
       }
+    },
+    {
+      "nome": "Candele e lumini",
+      "id": "chiese-candele",
+      "icona": "🕯️",
+      "tr": {
+        "en": {
+          "nome": "Candles and votive lights"
+        }
+      }
+    },
+    {
+      "nome": "Paramenti sacri",
+      "id": "chiese-paramenti",
+      "icona": "⛪",
+      "tr": {
+        "en": {
+          "nome": "Sacred vestments"
+        }
+      }
+    },
+    {
+      "nome": "Arredi sacri",
+      "id": "chiese-arredi",
+      "icona": "🪑",
+      "tr": {
+        "en": {
+          "nome": "Church furnishings"
+        }
+      }
+    },
+    {
+      "nome": "Arte sacra",
+      "id": "chiese-arte",
+      "icona": "🎨",
+      "tr": {
+        "en": {
+          "nome": "Sacred art"
+        }
+      }
     }
   ],
   "prodotti": [

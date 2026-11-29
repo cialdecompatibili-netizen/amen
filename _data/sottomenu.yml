@@ -71,3 +71,12 @@ Shop:
     url: /negozio/categoria/gruppi-di-casa/
   - title: "Quaderni e journal"
     url: /negozio/categoria/quaderni/
+  - divider: true
+  - title: "Candele e lumini"
+    url: /negozio/categoria/chiese-candele/
+  - title: "Paramenti sacri"
+    url: /negozio/categoria/chiese-paramenti/
+  - title: "Arredi sacri"
+    url: /negozio/categoria/chiese-arredi/
+  - title: "Arte sacra"
+    url: /negozio/categoria/chiese-arte/

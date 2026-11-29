@@ -39,3 +39,12 @@ Shop:
     url: /en/shop/category/home-groups/
   - title: "Notebooks and journals"
     url: /en/shop/category/journals/
+  - divider: true
+  - title: "Candles and votive lights"
+    url: /en/shop/category/candles/
+  - title: "Sacred vestments"
+    url: /en/shop/category/vestments/
+  - title: "Church furnishings"
+    url: /en/shop/category/furnishings/
+  - title: "Sacred art"
+    url: /en/shop/category/sacred-art/
