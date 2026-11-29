@@ -136,6 +136,42 @@
           "descrizione": "A guide for home groups: 8 meetings on the Gospel of Mark with questions, prayer and tips for leaders."
         }
       }
+    },
+    {
+      "id": "avvento-2026-sussidio",
+      "nome": "Avvento 2026: sussidio quotidiano di preghiera (PDF)",
+      "categoria": "avvento-natale",
+      "tipo": "digitale",
+      "prezzo_centesimi": 490,
+      "icona": "🕯️",
+      "immagine": "assets/foto/products/avvento-2026-sussidio.jpg",
+      "visibile": true,
+      "descrizione": "Dal 29 novembre al 24 dicembre: un brano, una riflessione, una domanda e una preghiera per ogni giorno.",
+      "descrizione_completa": "Un sussidio per vivere l'Avvento 2026 giorno per giorno, dalla prima domenica (29 novembre) alla vigilia di Natale: 26 letture bibliche, una breve riflessione, una domanda con spazio per scrivere e una preghiera.\n\nPensato per cinque minuti al giorno, da soli, in coppia o in famiglia. Serve solo una Bibbia in qualsiasi traduzione. PDF A4 stampabile, consegna via email, uso personale.",
+      "tr": {
+        "en": {
+          "nome": "Advent 2026: daily prayer guide (PDF)",
+          "descrizione": "From 29 November to 24 December: a Bible passage, a reflection, a question and a prayer for each day."
+        }
+      }
+    },
+    {
+      "id": "calendario-avvento-bambini",
+      "nome": "Calendario dell'Avvento per bambini (PDF da stampare)",
+      "categoria": "famiglia-bambini",
+      "tipo": "digitale",
+      "prezzo_centesimi": 390,
+      "icona": "🎄",
+      "immagine": "assets/foto/products/calendario-avvento-bambini.jpg",
+      "visibile": true,
+      "descrizione": "24 piccole attività da fare ogni giorno fino a Natale, da stampare e ritagliare.",
+      "descrizione_completa": "Un calendario dell'Avvento da stampare: per ogni giorno, dal 1° al 24 dicembre, una piccola attività per bambini dai 4 ai 10 anni (un disegno, un gesto gentile, una preghiera, una storia da leggere insieme).\n\nStampa, ritaglia le caselle e aprine una ogni mattina. PDF A4, consegna via email, uso personale.",
+      "tr": {
+        "en": {
+          "nome": "Advent calendar for kids (printable PDF)",
+          "descrizione": "24 small daily activities until Christmas, to print and cut out."
+        }
+      }
     }
   ]
 }
