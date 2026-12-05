@@ -1,11 +1,11 @@
 ---
 layout: single
 ref: padre-nostro
-title: "Padre nostro: testo della preghiera in italiano e in latino"
+title: "Padre nostro che sei nei cieli"
 date: 2026-11-29
 permalink: /blog/preghiere/padre-nostro/
-description: "Il testo del Padre nostro in italiano e in latino, con il brano di Matteo 6 e le differenze tra le versioni che si pregano oggi."
-excerpt: "Il testo del Padre nostro in italiano e in latino, con il brano di Matteo 6 e le differenze tra le versioni."
+description: "Il testo completo della preghiera Padre nostro che sei nei cieli, in italiano e in latino, con il brano di Matteo 6 e le differenze tra le versioni."
+excerpt: "Il testo completo della preghiera Padre nostro che sei nei cieli, in italiano e in latino."
 categories:
   - Preghiere
 header:
