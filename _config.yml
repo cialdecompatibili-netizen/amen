@@ -93,6 +93,9 @@ collections:
   progetti:
     output: true
     permalink: /progetti/:name/
+  enciclopedia:
+    output: true
+    permalink: /enciclopedia/:name/
 
 # _pages/ contiene le pagine del sito (il tema non le vede se non e' elencata qui).
 include:
@@ -170,6 +173,14 @@ defaults:
     values:
       layout: single
       author_profile: false
+  - scope:
+      path: ""
+      type: enciclopedia
+    values:
+      layout: single
+      author_profile: false
+      read_time: true
+      share: true
 
 category_archive:
   type: liquid

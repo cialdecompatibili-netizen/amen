@@ -290,5 +290,5 @@ function mount(k){
     if(pv.style.display==='block')pv.innerHTML=md2html(d.md,BASE);
   },500);
 }
-['servizi','progetti'].forEach(mount);
+['servizi','progetti','enciclopedia'].forEach(mount);
 })();

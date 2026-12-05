@@ -6,9 +6,10 @@
 (function(){
 const C={
   servizi:{dir:'_servizi',nome:'Servizio',plur:'Servizi',icon:'🛠',ord:'ordine',ordLabel:'Ordine (1 = primo)'},
-  progetti:{dir:'_progetti',nome:'Progetto',plur:'Progetti',icon:'🏗',ord:'importance',ordLabel:'Importanza (1 = primo)'}
+  progetti:{dir:'_progetti',nome:'Progetto',plur:'Progetti',icon:'🏗',ord:'importance',ordLabel:'Importanza (1 = primo)'},
+  enciclopedia:{dir:'_enciclopedia',nome:'Voce',plur:'Enciclopedia',icon:'📖',ord:'ordine',ordLabel:'Ordine (1 = primo)'}
 };
-const st={servizi:{path:null},progetti:{path:null}};
+const st={servizi:{path:null},progetti:{path:null},enciclopedia:{path:null}};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/\\/g,'\\\\').replace(/"/g,'\\"');
 const slug=t=>t.toLowerCase().replace(/[àáâ]/g,'a').replace(/[èéê]/g,'e').replace(/[ìí]/g,'i').replace(/[òó]/g,'o').replace(/[ùú]/g,'u').replace(/[^a-z0-9\s-]/g,'').trim().replace(/\s+/g,'-');
@@ -48,6 +49,7 @@ function init(){
   let nav='<div class="nav-label">Servizi e lavori svolti</div>';
   for(const k in C){
     main.insertAdjacentHTML('beforeend',build(k));
+    if(k==='enciclopedia')nav+='<div class="nav-label">Enciclopedia</div>';
     nav+=`<button class="nav-item" onclick="collShow('${k}',this)"><span class="icon">${C[k].icon}</span>${C[k].plur}</button>`;
   }
   if(shop)shop.insertAdjacentHTML('beforebegin',nav);
