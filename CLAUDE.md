@@ -131,3 +131,4 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 ## Cose che funzionano
 - Tendina Shop nella lingua base: va in _data/sottomenu.yml con chiave Shop (shop_nav.yml non viene letto fuori dalle lingue i18n, il menu resta un link semplice).
 - Script che rigenerano home/blog/shop: Desktop\claudetemp\home_amen_v2.py, blog_shop_amen.py, shop_menu_amen.py (backup in claudetemp\backup_amen_*).
+- Testi SEO enciclopedia: script Python in claudetemp che tiene il front matter e sostituisce solo il corpo di _enciclopedia/<slug>.md (esempio enc_seo1.py), poi un solo commit; verifica online cercando un sottotitolo.
