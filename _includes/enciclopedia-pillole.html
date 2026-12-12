@@ -1,0 +1,38 @@
+{%- comment -%}
+ELENCO ENCICLOPEDIA A PILLOLE ORIZZONTALI (stesso stile delle pillole "Argomenti" del blog).
+Uso: {% include enciclopedia-pillole.html %}  (da _pages/enciclopedia.md). Legge la collection "enciclopedia", ordinata per `ordine`.
+Ogni voce e' una pillola che porta alla sua pagina. Le classi .cl-* sono le stesse del blog (lista-categoria.html).
+{%- endcomment -%}
+{%- assign voci = site.enciclopedia | sort: "ordine" -%}
+<style>
+#page-title{display:none}
+.cl{--cl-ink:#14181f;--cl-mute:#5d6673;--cl-line:#e3e6ea;--cl-acc:var(--t-accent,#1f3a5f);max-width:1080px;margin:0 auto;color:var(--cl-ink)}
+.cl a{text-decoration:none}
+.cl-head{padding-bottom:1.8rem;border-bottom:1px solid var(--cl-line);margin-bottom:1rem}
+.cl-h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2rem,4.2vw,3rem);font-weight:500;line-height:1.1;margin:0 0 .7rem}
+.cl-desc{font-size:1.05rem;line-height:1.7;color:var(--cl-mute);max-width:46rem;margin:0 0 .8rem}
+.cl-count{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--cl-acc)}
+.cl-topics{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cl-topics a{padding:.35rem .9rem;border:1px solid var(--cl-line);border-radius:999px;font-size:.85rem;color:var(--cl-ink)}
+.cl-topics a:hover{border-color:var(--cl-acc);color:var(--cl-acc)}
+.cl-empty{padding:2.5rem 0;color:var(--cl-mute)}
+</style>
+
+<div class="cl">
+  <header class="cl-head">
+    <h1 class="cl-h1">{{ page.title }}</h1>
+    {%- if page.description and page.description != "" %}
+    <p class="cl-desc">{{ page.description }}</p>
+    {%- endif %}
+    <span class="cl-count">{{ voci | size }} {% if voci.size == 1 %}voce{% else %}voci{% endif %}</span>
+    {%- if voci.size > 0 %}
+    <nav class="cl-topics" aria-label="Voci dell'enciclopedia">
+      {%- for v in voci %}
+      <a href="{{ v.url | relative_url }}">{{ v.title }}</a>
+      {%- endfor %}
+    </nav>
+    {%- else %}
+    <p class="cl-empty">Qui non ci sono ancora voci.</p>
+    {%- endif %}
+  </header>
+</div>
